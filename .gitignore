@@ -1,0 +1,28 @@
+# Sensitive config & local state
+.env
+config.json
+workspace_state.json
+
+# Workspace folders & outputs
+01_raw_png/*
+!01_raw_png/.gitkeep
+02_clean_eps/*
+!02_clean_eps/.gitkeep
+metadata.csv
+.trace_done
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Frontend dependencies & build output
+frontend/node_modules/
+frontend/dist/.trace_error
+.trace_error
