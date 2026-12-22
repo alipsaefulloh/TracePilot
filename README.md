@@ -1,4 +1,3 @@
-cd /c/TracePilot && cat << 'EOF' > README.md
 # TracePilot
 
 [![Download TracePilot for Windows](https://img.shields.io/badge/Download-TracePilot.exe%20(Windows)-FF9A00?style=for-the-badge&logo=windows)](https://github.com/alipsaefulloh/TracePilot/releases/latest)
@@ -149,5 +148,3 @@ Setelah aset selesai di-*submit*, klik tombol **Reset** di pojok kanan atas untu
 - LinkedIn: [Alip Saefulloh](https://www.linkedin.com/in/alipsaefulloh)
 
 Jika alat ini membantu workflow microstock kamu, silakan beri bintang (**Star**) pada repositori ini.
-EOF
-git add README.md && git commit -m "docs: add beginner download badge and guide to README" && git push
